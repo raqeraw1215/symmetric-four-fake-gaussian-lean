@@ -1,0 +1,10 @@
+Grid 0 <= s <= 20, 1 <= m <= 200, 0 <= a,b <= 3
+Exact polynomial quotients 9739
+Coefficient count 3660499
+Nonempty saturated subsets checked 56229
+Cases without a divisibility matching 3166
+SHA-256 of ordered polynomial cases and coefficients 23398604181d22254b0b7f597955c3f2902b79bcbf5113ab1e4e67ffe73d0d32
+Collision (s, m, a, b) = (2, 20, 1, 2)
+Missing complements of 3 and 6 [26, 23]
+Common targets with multiplicity [24, 24] gcd 3
+Degree 120 minimum coefficient 0 maximum coefficient 686

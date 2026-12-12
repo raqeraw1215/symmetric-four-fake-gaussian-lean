@@ -1,0 +1,13 @@
+ℹ [8706/8713] Replayed SymmetricFour.Counts
+info: SymmetricFour/Counts.lean:64:0: 'SymmetricFour.counts_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8707/8713] Replayed SymmetricFour.Pack
+info: SymmetricFour/Pack.lean:39:0: 'SymmetricFour.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8708/8713] Replayed SymmetricFour.Coins
+info: SymmetricFour/Coins.lean:25:0: 'SymmetricFour.coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8711/8713] Replayed SymmetricFour.GLY
+info: SymmetricFour/GLY.lean:2061:0: 'M4C.gly_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8712/8713] Replayed SymmetricFour
+info: SymmetricFour.lean:71:0: 'SymmetricFour.complementary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SymmetricFour.lean:72:0: 'SymmetricFour.symmetric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8713 jobs).
+Exit code 0

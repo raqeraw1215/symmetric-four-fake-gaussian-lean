@@ -1,0 +1,3 @@
+ℹ [8706/8706] Built SymmetricFour.GLY (42s)
+info: SymmetricFour/GLY.lean:2061:0: 'M4C.gly_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8706 jobs).

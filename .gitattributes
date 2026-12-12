@@ -1,0 +1,3 @@
+# Preserve the bytes recorded in the Lean build logs and SHA256SUMS.
+* -text
+*.pdf binary

@@ -1,0 +1,23 @@
+Exhaustive grid  0 <= s <= 20, 1 <= m <= 200, 0 <= a,b <= 3
+cases                       67200
+nonpolynomial               57461
+polynomial                   9739
+constant                     4200
+all_positions                3301
+unequal_positive             1711
+coefficient_count         3660499
+subset_count                56229
+no_matching                  3166
+SHA-256 of ordered polynomial cases and coefficients 23398604181d22254b0b7f597955c3f2902b79bcbf5113ab1e4e67ffe73d0d32
+Every polynomial case passed full D * F = N, reciprocity and nonnegativity.
+Every nonempty saturated subset passed its additive monoid count.
+
+Example (s, m, a, b) (8, 99, 1, 2)
+Denominator degrees (9, 10, 10, 11, 11, 12)
+Numerator degrees (108, 109, 109, 110, 110, 111)
+Large-shift bound 2*n*floor(n/2)-2 for n=s+4 142
+Selected denominator support (9, 12) with total multiplicity 2
+Numerator neighbors by divisibility, including repeats [108]
+Numerator multiplicity in the generated additive monoid 2
+Quotient degree 594 maximum coefficient 6717 first attained at 292
+These are finite checks only.

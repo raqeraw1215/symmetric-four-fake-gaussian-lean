@@ -1,0 +1,35 @@
+2026-12-12T05:02:45.825574+00:00
+LEAN_NUM_THREADS=2
+$ lean --version
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Exit code 0
+$ lake --version
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+Exit code 0
+$ git -C .lake/packages/mathlib rev-parse HEAD
+0df444a360eaa60ab8c11dca51a86af692955474
+Exit code 0
+473ae36f0edf9b98e48dd830690d502b255e769bf5eb8250dae5e2d852815a48 SymmetricFour.lean
+8d172fb1dfb99d4f6d8c9ecb7e63dc3f7637ed1f97ba293a02274f2e5c1d2a0c Audit.lean
+b314d371c1dde78c350df0651eb26bc1edea3c7598628ec9c5bb53c9e6a39aad SymmetricFour/Coins.lean
+c9a9867791b04aee637f5168eb1003d4c43a06403c859bbc7097dcb446a172f3 SymmetricFour/Counts.lean
+5699d3e4707ed7f321c45554ddbaadc55189d86be6eb93178bd6e6e6e2199b5f SymmetricFour/GLY.lean
+75766c6c785c88d416b40a09b8324ec4aa071151ac34bf8f4106015ad0d697f9 SymmetricFour/Hall.lean
+ac6f85c3a61d69e35bdb5de2c9d080f851cfa55215df57d0a234bb8774ec0bfa SymmetricFour/Pack.lean
+858f3184162a8e9ac1be0d8f3908098f729e977a81a1abd44bcf46281c53b79d SymmetricFour/Window.lean
+$ lake build
+ℹ [8706/8713] Built SymmetricFour.Pack (26s)
+info: SymmetricFour/Pack.lean:39:0: 'SymmetricFour.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8707/8713] Built SymmetricFour.GLY (26s)
+info: SymmetricFour/GLY.lean:2061:0: 'M4C.gly_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8708/8713] Built SymmetricFour.Coins (25s)
+info: SymmetricFour/Coins.lean:25:0: 'SymmetricFour.coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8709/8713] Built SymmetricFour.Counts (26s)
+info: SymmetricFour/Counts.lean:64:0: 'SymmetricFour.counts_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8710/8713] Built SymmetricFour.Window (23s)
+✔ [8711/8713] Built SymmetricFour.Hall (25s)
+ℹ [8712/8713] Built SymmetricFour (27s)
+info: SymmetricFour.lean:71:0: 'SymmetricFour.complementary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SymmetricFour.lean:72:0: 'SymmetricFour.symmetric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8713 jobs).
+Exit code 0

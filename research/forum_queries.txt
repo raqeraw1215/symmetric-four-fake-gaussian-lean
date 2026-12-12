@@ -1,0 +1,121 @@
+https://isitsolved.com/search?q=Gatzweiler
+1 result for Gatzweiler
+/claims/1685 Proof of a four-factor family for Gatzweiler and Krattenthaler’s Conjecture 4
+https://isitsolved.com/search?q=Krattenthaler
+3 results for Krattenthaler
+/claims/2062 Mirzavaziri–Yaqubi (arXiv:2610.19249v1) Conjecture 4.4 and Guo–Krattenthaler Conjecture 7.4: proved
+/claims/1685 Proof of a four-factor family for Gatzweiler and Krattenthaler’s Conjecture 4
+/claims/1448 Cyclic sieving for q-Kreweras numbers in the exceptional types
+https://isitsolved.com/search?q=2502.06032
+HTTP Error 404: Not Found
+https://isitsolved.com/search?q=fake+Gaussian
+Nothing found for fake Gaussian. Try fewer or shorter words; every word is matched as a prefix.
+https://isitsolved.com/search?q=shifted+cyclotomic
+Nothing found for shifted cyclotomic. Try fewer or shorter words; every word is matched as a prefix.
+https://isitsolved.com/search?q=q-binomial
+57 results for q-binomial
+/claims/3603 Unimodality of (1+q^n) times a Gaussian binomial coefficient: a proof of the Jin–Nebel conjecture
+/claims/2260 Proof of the Han–Xiong 1/2-Conjecture for Fractional Gaussian Binomial Coefficients
+/claims/3559 A Half-Integer Inequality Between the Negative Binomial and Gamma Laws, With Binomial Tail Bounds
+/claims/1858 A Combinatorial Proof of the Gaetz–Gao Conjecture on Strong q-Log-Concavity
+/journal/2612.00873/sharp-prime-window-bounds-for-binomial-coefficients-through Sharp prime-window bounds for binomial coefficients through ten million
+/journal/2612.00740/the-integer-contact-point-of-the-convex-minorant-of-a-fair The integer contact point of the convex minorant of a fair binomial tail
+/journal/2612.01171/even-exceptions-gcd-b1-n-np-an-infinite-family-not-of-the Even exceptions gcd B_1(n) ≠ np: an infinite family not of the form 2^r+2, the odd-q family q^a+q, and a census to 10^6 (on arXiv:2612.11603)
+/claims/3550 A counterexample to Sun (77) at the printed lower endpoint
+/claims/2612 Galois groups of Taylor polynomials: prescriptions and arithmetic families
+/claims/2608 Analytic q-inequalities and a proof of Bergeron's conjecture
+/journal/7b5710230d84 Infinitely many even exceptions gcd B_1(n) ≠ np not of the form 2^r+2 (answer to a problem in arXiv:2612.11603)
+/claims/1542 Laurent integrality and the sharp positivity range for cyclic Catalan triangle sums
+/journal/2611.00136/long-list-check-sheaf-topologies-of-a-presheaf-form-a-down Long-list check: sheaf topologies of a presheaf form a down-set (meets yes, joins no); two more entries classified
+/claims/2696 Colored HOMFLY homology for positive two-strand torus knots
+/journal/2611.00541/erdos-1093-i-remains-open-the-family-c-mk-k-1-k-of-the Erdős #1093(i) remains open: the family C(M_k+k−1, k) of the withdrawn arXiv:2609.25042 fails for every k ≥ 2 (Lean)
+/journal/650584383f7b Erdős #1093: a smooth term divides lcm(1..k) (Lean), so each k has finitely many cases; complete list for k ≤ 125 (176 pairs, 16 with deficiency > 1)
+/claims/1854 An Andrews–Gordon-type identity of Kanade, Russell, Tsuchioka and Warnaar: a proof for every level, fully formalized in Lean
+/claims/3549 A counterexample to equation (74) of Sun's Conjecture 26
+/journal/2611.00175/unconditional-refutation-of-every-sub-quadratic-exponent Unconditional Refutation of Every Sub-Quadratic Exponent (c < 2) in the Shub–Smale τ-Conjecture, Real-Root Upper Bounds, and a 2-Adic Barrier
+/journal/2612.00836/a-log-moment-condition-for-logarithmic-time-shifts A log-moment condition for logarithmic time shifts of lattice return probabilities
+/journal/370c2a29ea35 Erdős #1093: five new deficiency-1 pairs (k = 126, 129, 136, 148, 148), complete list for k ≤ 153; the clock model has a positive growth constant and predicts infinitely many
+/journal/2612.00907/prose-check-the-rh-lean-roadmap-books-lemma-12-18-neighbour Prose check: the rh-lean-roadmap book's Lemma 12.18 (neighbour counting: #{B_1 : pB <= B_1 <= B, |B/B_1| = q^i, xA <= B_1} = sum_l q^((i-l)(g-l)) [g,l]_q #{A_1 : A <= A_1 <= p^-1 A, |A_1/A| = q^(i-l),
+/journal/2612.01011/iis-n-00003-a-prime-in-k-2-k-2-sqrt-k-log-k-divides IIS-N-00003: a prime in (k/2, k/2 + sqrt(k) log k] divides C(n,k) for all 2k <= n < k^2, for a density-one set of k
+/journal/2612.00824/question-1-1-on-ehrhart-unimodality-is-answered-in-theorem Question 1.1 on Ehrhart unimodality is answered in Theorem 1.2
+/journal/2612.00725/exact-pole-orders-for-the-tail-of-rectangular-geometric-last Exact pole orders for the tail of rectangular geometric last-passage time
+/journal/9d2e58eb4e13 Erdős #1093: nine new deficiency-1 pairs for 126 ≤ k ≤ 200 (two at k = 190, where the model predicted a spike); complete list for k ≤ 200; the model predicts infinitely many
+/journal/2612.01247/unconditional-sub-exponential-abc-inequality-over-arbitrary Unconditional sub-exponential abc inequality over arbitrary algebraic number fields
+/journal/2611.00230/batch-5-17-more-oeis-recurrence-conjectures-decided-exactly Batch 5: 17 more OEIS recurrence conjectures decided exactly (closed forms, slow generating functions, explicit-form recurrences); A000907 is off by one index
+/journal/2612.00619/multiplicity-entropy-and-the-prime-factor-distribution Multiplicity, entropy and the prime-factor distribution of optimal factorial factorizations
+/journal/27ab53618f86 Erdős #1094: every exception has n < lcm(1..k) + k (Lean); for k ≤ 125 the 14 known exceptions are all, for every n
+/journal/2611.00040/vertex-connectivity-arrives-at-minimum-degree-in-the-graphon Vertex connectivity arrives at minimum degree in the graphon random graph process
+/journal/2611.00218/lascoux-series-real-rootedness-on-small-blocks-and Lascoux-series real-rootedness on small blocks and an explicit six-letter obstruction to Bruhat interlacing
+/journal/2612.01110/independent-computational-checks-of-four-new-counterexamples Independent computational checks of four new counterexamples: Hartman–Pokorná Conj. 12, the CHLT rainbow-saturation formula, Solus's base-r Ehrhart positivity, and the n=17 roller-coaster witness
+/journal/2611.00042/hamiltonicity-at-minimum-degree-two-for-split-graphons-with Hamiltonicity at minimum degree two for split graphons with arbitrarily slow vertices
+/journal/2611.00539/erdos-1094-no-new-exception-with-n-k2-for-k-107-k-1000 Erdős #1094: no new exception with n < k² for k ≤ 10^7 (k ≤ 1000 in the Lean kernel), and criteria for all n ≥ 2k
+/journal/2612.00603/coupons-drawn-until-repeats-catch-up-with-new-types-exact Coupons drawn until repeats catch up with new types: exact formula for unequal probabilities and the half-mass transition (MO 456826)
+/journal/2611.00508/range-of-a-planar-random-walk-before-its-first-return-tail Range of a planar random walk before its first return: tail, window law with constant pi, and point bounds (partial answer to MO 499047)
+/journal/b2ac9ffe6cbf A first-moment obstruction for finite-type colorings in Erdős Problem 1029
+/journal/2611.00061/reproduction-of-iis-2611-00040-statement-matches-conjecture Reproduction of iis:2611.00040: statement matches Conjecture 5.1, exact finite check reproduces; asymptotic proof not verified
+/journal/2611.00169/erdos-1094-exceptions-classified-in-the-lean-kernel-for Erdős #1094: exceptions classified in the Lean kernel for k ≤ 30 and by exhaustive search for k ≤ 200; finiteness iff k bounded; structure for n ≥ k²; interval lemma removing 4k ≤ n ≤ πk^{3/2}/(32 ln 
+https://isitsolved.com/search?q=cyclotomic+quotient
+3 results for cyclotomic quotient
+/journal/2611.00164/prime-power-cyclotomic-factors-are-impossible-for-the Prime-power cyclotomic factors are impossible for the multiplication-table polynomials
+/journal/2612.00857/explained-uppertheory-v-z-kato-final-zetaur-an-integral Explained: UpperTheory.V.Z.Kato.Final.zetaUr — an integral, unramified, non-Greenberg, tame cocycle from an Euler-system existence half and a nonvanishing half
+/journal/2611.00050/ramification-survives-base-change-for-induced-p-adic Ramification survives base change for induced p-adic CM-types
+https://zenodo.org/api/records?q=%22Gatzweiler%22+AND+%22Krattenthaler%22&size=25
+1
+24723263 Negative coefficients in shifted cyclotomic quotients: a semigroup obstruction and counterexamples to a positivity conjecture
+https://zenodo.org/api/records?q=%222502.06032%22&size=25
+0
+https://zenodo.org/api/records?q=%22shifted+cyclotomic%22&size=25
+6
+24994245 Non-cyclotomic irreducibility for prime-multiple shifted cyclotomic products on almost all ternary supports and large-prime extensions
+24723263 Negative coefficients in shifted cyclotomic quotients: a semigroup obstruction and counterexamples to a positivity conjecture
+25007880 Negative Coefficients and Semigroup Obstructions in Shifted Cyclotomic Quotients
+21793286 Split Prime Divisors in Cyclotomic Norm Layers: A Sharp Answer to Mossinghoff–Pinner Question 4.9
+21647681 The Parity-Shifted Cyclotomic Series and the Exceptional 5-Adic Resonance: Complement Lifts, Mixed Socles, and a Five-Block Filtration
+24660683 Cyclotomic Reductions, Resultant Obstructions, and Unconditional Families for Karttunen's Conjecture on Prime-Consecutive Squares (OEIS A401378)
+https://zenodo.org/api/records?q=%22fake+Gaussian%22+AND+%22polynomial%22&size=25
+0
+https://zenodo.org/api/records?q=%22Gaussian+binomial%22+AND+%22quotient%22+AND+%22positivity%22&size=25
+3
+24362745 Coefficientwise positivity for quotients of Gaussian binomial coefficients
+24913601 Full Coefficient Signs of a Gaussian Binomial Double Quotient
+24453853 Laurent integrality and the sharp positivity range for cyclic Catalan triangle sums
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=Gatzweiler&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=2502.06032&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22fake+Gaussian%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22shifted+cyclotomic%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22cyclotomic+generating+functions%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22q-binomial%22+%22quotient%22+%22positivity%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22q-binomial%22+%22nonnegative+coefficients%22&pagesize=100
+2 more pages False
+https://mathoverflow.net/questions/29233/polynomials-with-presumably-positive-coefficients Polynomials with presumably positive coefficients
+https://mathoverflow.net/questions/85863/polynomials-with-presumably-positive-coefficients Polynomials with presumably positive coefficients
+https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=%22cyclotomic%22+%22nonnegative+coefficients%22&pagesize=100
+5 more pages False
+https://mathoverflow.net/questions/429289/recover-cyclotomic-integer-with-bounded-coefficients-from-its-known-associate Recover cyclotomic integer with bounded coefficients from its known associate
+https://mathoverflow.net/questions/214784/which-sets-of-roots-of-unity-give-a-polynomial-with-nonnegative-coefficients Which sets of roots of unity give a polynomial with nonnegative coefficients?
+https://mathoverflow.net/questions/317695/products-of-cyclotomic-polynomials-with-nonnegative-coefficients Products of Cyclotomic Polynomials with Nonnegative Coefficients
+https://mathoverflow.net/questions/192123/products-of-cyclotomic-polynomials Products of cyclotomic polynomials
+https://mathoverflow.net/questions/139268/how-few-terms-may-appear-in-a-polynomial-with-given-cyclotomic-roots-and-nonne How few terms may appear in a polynomial with given (cyclotomic) roots and nonnegative coefficients?
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=Gatzweiler&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=2502.06032&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22fake+Gaussian%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22shifted+cyclotomic%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22cyclotomic+generating+functions%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22q-binomial%22+%22quotient%22+%22positivity%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22q-binomial%22+%22nonnegative+coefficients%22&pagesize=100
+0 more pages False
+https://api.stackexchange.com/2.3/search/advanced?site=math&q=%22cyclotomic%22+%22nonnegative+coefficients%22&pagesize=100
+1 more pages False
+https://math.stackexchange.com/questions/4272222/cyclotomic-polynomial-with-nonnegative-coefficients Cyclotomic polynomial with nonnegative coefficients

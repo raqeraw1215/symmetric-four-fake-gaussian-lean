@@ -1,0 +1,11 @@
+2026-12-12T05:05:36.630349+00:00
+LEAN_NUM_THREADS=2
+$ lake env leanchecker --verbose SymmetricFour
+replaying SymmetricFour
+replaying SymmetricFour.Window
+replaying SymmetricFour.Pack
+replaying SymmetricFour.Hall
+replaying SymmetricFour.GLY
+replaying SymmetricFour.Counts
+replaying SymmetricFour.Coins
+Exit code 0

@@ -1,0 +1,340 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,top=26mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{173753}
+\definecolor{link}{HTML}{145978}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+ pdftitle={Coefficientwise positivity for four consecutive complementary weights},
+ pdfauthor={AI-assisted research manuscript}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Four consecutive complementary weights}}
+\fancyhead[R]{\small\color{ink}11 December 2026}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\N}{\mathbb Z_{\ge 0}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\gen}[1]{\langle #1\rangle}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\,:#1}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\Large\bfseries\color{ink}Coefficientwise positivity for four consecutive\\[3pt]complementary weights\par}
+\vspace{7pt}
+{\large A symmetric family of fake Gaussian polynomials\par}
+\vspace{7pt}
+{\small Research manuscript \quad$\cdot$\quad 11 December 2026\par}
+\end{center}
+
+\begin{abstract}
+We prove Gatzweiler and Krattenthaler's symmetric positivity conjecture
+for exponent vectors \((0^s,a,b,b,a,0^s)\) at every positive shift.
+More generally, take any list of weights from four consecutive positive integers
+and pair each weight with its complement in a common sum. Under a linear lower
+bound on this sum, polynomiality implies that the quotient is a Hilbert series
+of a weighted complete intersection. The key step turns counts of multiples
+into additive semigroup counts for every subset of labels. For each subset we study the weights whose complements cannot
+be generated. If two distinct such weights divide the same numerator degree,
+the interval width forces every numerator multiple of their gcd to be
+represented at a label outside the subset.
+The polynomial positivity theorem is formalized in Lean 4 with Mathlib.
+\end{abstract}
+
+\section{Introduction}
+For \(s,a,b\in\N\) and \(m\ge1\), set
+\[
+ R_{s,m,a,b}(q)=\prod_{i=1}^4
+ \left(\frac{1-q^{m+s+i}}{1-q^{s+i}}\right)^{e_i},
+ \qquad (e_1,e_2,e_3,e_4)=(a,b,b,a).
+\]
+This quotient corresponds to the sequence \((0^s,a,b,b,a,0^s)\) in Conjecture~3 of
+Gatzweiler and Krattenthaler~\cite{GK}. Their footnote~2 describes numerical
+experiments with this family. Remark~7(2) treats sequences with one, two or
+three central entries. The hypothesis concerns polynomiality at the specified
+shift \(m\). Throughout, we count repeated weights with their full multiplicity.
+
+\section{Main theorem}
+\begin{theorem}\label{main}
+Let \(s,r\in\N\) and let \(C\) be an integer with \(C\ge 2s+6\). For \(1\le i\le r\), take
+\(B_i\in\{s+1,s+2,s+3,s+4\}\) and put \(A_i=C-B_i\).
+If
+\[
+ P(q)=\prod_{i=1}^r\frac{1-q^{A_i}}{1-q^{B_i}}\in\Z[q],
+\]
+then \(P(q)\in\N[q]\). The multiplicities of the four possible weights are arbitrary.
+\end{theorem}
+
+\begin{corollary}\label{target}
+If \(R_{s,m,a,b}(q)\in\Z[q]\), then \(R_{s,m,a,b}(q)\in\N[q]\).
+\end{corollary}
+\begin{proof}
+Take \(C=m+2s+5\) and repeat \(s+i\) exactly \(e_i\) times.
+Its complement is \(m+s+5-i\). Reversing the numerator preserves the
+multiplicities, and \(m\ge1\) gives \(C\ge2s+6\).
+Zero exponents just omit labels. The empty product is \(1\).
+\end{proof}
+
+\newpage
+\section{Preliminaries}
+Write \([r]=\{1,\ldots,r\}\). For \(I\subseteq[r]\), let
+\[
+ G_I=\gen{B_i:i\in I}
+      =\left\{\sum_{i\in I} c_i B_i : c_i\in\N\right\}.
+\]
+For a list \(U\) and \(d\ge1\), write \(V_d(U)=\{i\in[r]:d\mid U_i\}\).
+Since \(C\ge2s+6\), every \(A_i\) is at least \(s+2\).
+At a primitive \(d\)-th root of unity, the multiplicity of the zero of
+\(1-q^n\), \(n>0\), is one if \(d\mid n\) and zero otherwise. Indeed the
+derivative is nonzero at every such root. Polynomiality therefore gives
+\begin{equation}\label{div}
+ \card{V_d(B)}\le \card{V_d(A)}\qquad(d\ge1).
+\end{equation}
+Conversely, factoring into cyclotomic polynomials shows that these inequalities
+suffice for polynomiality. We only need the forward implication for the proof.
+
+\paragraph{The complete-intersection criterion.}
+By Propositions 3.3 and 3.6 of Gatzweiler, Levic\'an-Santib\'a\~nez and
+Yoshida~\cite{GLY}, it suffices to show
+\begin{equation}\label{hall}
+ \card{I}\le\card{\{k\in[r]: A_k\in G_I\}}
+ \qquad\text{for every } I\subseteq[r].
+\end{equation}
+Indeed, the two lists have the same length and consist of positive integers.
+For \(r>0\), the criterion gives a homogeneous regular sequence of degrees
+\(A_i\) in a polynomial ring with variable weights \(B_i\). Dividing out one
+regular element of degree \(A_i\) multiplies the Hilbert series by
+\(1-q^{A_i}\). The resulting series is \(P(q)\), whose coefficients are
+dimensions of graded pieces. For \(r=0\) the assertion is immediate.
+In \eqref{hall} two equal values at different indices contribute twice.
+
+\begin{lemma}[Two generators]\label{coins}
+Let \(x,y,M>0\) be integers with \(x\mid M\) and \(y\mid M\).
+If \(t\in\N\), \(\gcd(x,y)\mid t\) and \(M<t+x+y\), then \(t\in\gen{x,y}\).
+\end{lemma}
+\begin{proof}
+The congruences \(u\equiv0\pmod x\), \(u\equiv t\pmod y\)
+have a solution \(0\le u<\operatorname{lcm}(x,y)\le M\).
+Since \(M-u\) is a positive multiple of \(x\), we have
+\(u\le M-x<t+y\). If \(u>t\), then \(u-t\) is a positive multiple of \(y\),
+a contradiction. Hence \(t=u+(t-u)\) is a sum of nonnegative multiples of
+\(x\) and \(y\), respectively.
+\end{proof}
+
+\paragraph{Missing labels.}
+Fix \(I\), abbreviate \(G=G_I\), and put
+\[
+ K=\{k:A_k\in G\},\qquad D=I\setminus K,\qquad T=K\setminus I.
+\]
+Cancelling \(I\cap K\) reduces \eqref{hall} to \(\card D\le\card T\).
+Call a value \(x\) missing if \(x=B_i\) for some \(i\in D\).
+Thus \(x\in G\) but \(C-x\notin G\). A target of \(x\) is any label \(h\)
+with \(x\mid A_h\). At least one exists by \eqref{div}. Every such \(h\)
+belongs to \(T\), since \(A_h=ux\in G\) with \(u\ge1\), while
+\begin{equation}\label{transfer}
+ C-x=(u-1)x+B_h
+\end{equation}
+forces \(B_h\notin G\), and therefore \(h\notin I\).
+
+\newpage
+\section{Proof of Theorem~\ref{main}}
+Call it a collision when two \emph{distinct} missing values have a common
+target. Without collisions we can apply \eqref{div} separately for each
+missing value. A collision prevents us from adding those counts, since
+we could count a shared label twice. We will show that in this case one
+count at a different modulus suffices.
+
+\begin{lemma}\label{collision}
+Suppose \(x<y\) are missing and \(M=A_h\) is a common target degree.
+Set \(g=\gcd(x,y)\). Then \(g\ge2\), every label in \(V_g(A)\)
+lies in \(T\), and the only missing values are \(x,y\).
+\end{lemma}
+\begin{proof}
+If \(g=1\), then Lemma~\ref{coins} applies to \(t=C-x\) because
+\(t+x+y=C+y>M\). This gives \(C-x\in\gen{x,y}\subseteq G\),
+a contradiction. Consequently \(g\ge2\). Both \(x\) and \(y-x\)
+are positive multiples of \(g\), so
+\begin{equation}\label{spacing}
+ y-x\ge2,\qquad y\ge4,\qquad x\le s+2.
+\end{equation}
+
+Take \(k\in V_g(A)\). Since \(M-A_k=B_k-B_h\le3\), we have
+\(M<A_k+y\). Lemma~\ref{coins} gives \(A_k\in\gen{x,y}\subseteq G\), so \(k\in K\).
+To show \(k\notin I\), we use the same bound a second time. Put
+\[
+ t=A_k-x\ge0,
+ \qquad t+x+y=A_k+y>M .
+\]
+Here \(A_k\ge s+2\ge x\), and \(g\mid t\). Thus \(t\in\gen{x,y}\).
+If \(B_k\in G\), then \(C-x=t+B_k\in G\), contradicting the choice of \(x\).
+Hence \(B_k\notin G\), and \(k\in T\).
+The strict inequality here uses the difference between the span three
+of the degrees and the lower bound four on \(y\).
+
+Suppose a third distinct value \(z\) is missing. All targets of \(x,y,z\)
+have weights outside \(G\) by \eqref{transfer}. Since \(x,y,z\) are three
+distinct weights in \(G\) and there are at most four possible values in
+total, every target has the same weight. Their common degree is therefore
+\(M\). Each pair among \(x,y,z\) shares a target, so each pair is separated by
+at least two by \eqref{spacing}. Three integers with that spacing span at
+least four, whereas all the weights span at most three.
+\end{proof}
+
+\begin{proof}[Completion of the proof]
+Let \(U=\{B_i:i\in D\}\) be the set of missing values. If there is no
+collision, the sets \(V_x(A)\), \(x\in U\), are pairwise disjoint subsets
+of \(T\). The multiplicity of \(x\) in \(D\) is at most \(\card{V_x(B)}\).
+Therefore
+\[
+ \card D
+ \le\sum_{x\in U}\card{V_x(B)}
+ \le\sum_{x\in U}\card{V_x(A)}
+ \le\card T .
+\]
+If there is a collision, Lemma~\ref{collision} gives \(U=\{x,y\}\)
+and \(V_g(A)\subseteq T\). Since \(D\subseteq V_g(B)\), a single
+instance of \eqref{div} gives
+\[
+ \card D\le\card{V_g(B)}\le\card{V_g(A)}\le\card T .
+\]
+In either case \eqref{hall} follows for this \(I\), and \(I\) was arbitrary.
+The complete-intersection criterion finishes the proof.
+\end{proof}
+
+\newpage
+\section{Examples and related work}
+
+\paragraph{Why additive representations matter.}
+Take \((s,m,a,b)=(8,99,1,2)\). The two lists in increasing order are
+\[
+ B=(9,10,10,11,11,12),\qquad
+ A^{\uparrow}=(108,109,109,110,110,111).
+\]
+The counts in \eqref{div} can be checked directly. The only numerator label
+divisible by either \(9\) or \(12\) has degree \(108\), so these two weights
+cannot be assigned distinct divisible degrees. But \(111=3\cdot9+7\cdot12\)
+supplies the second degree for \eqref{hall}. The large-degree hypothesis of
+\cite[Theorem~3.9]{GLY} would require
+\(2\cdot12\lfloor11/2\rfloor-9<108\), whereas the left side is \(111\).
+
+\paragraph{A collision with \(g\nmid C\).}
+Take \((s,m,a,b)=(2,20,1,2)\), so \(C=29\).
+The denominator weights are \(3,4,4,5,5,6\), and the numerator degrees
+are \(23,24,24,25,25,26\) in increasing order.
+For \(d=1,\ldots,6\) the denominator counts are \(6,3,2,2,2,1\) and
+the numerator counts are \(6,3,2,2,2,2\).
+For the subset of weights \(3,6\), both complements \(26,23\)
+are missing from \(3\N\). The two labels of degree \(24\) are external.
+They supply exactly the two labels needed, even though the gcd \(3\) does
+not divide \(29\).
+
+\paragraph{Relation to earlier results.}
+The equal-multiplicity case reduces to the ordinary Gaussian quotient
+studied in \cite{YZ}. For \(a=b=1\) its Gaussian parameters are
+\(n=m+2s+4,\ k=s+4,\ \ell=s\). If a positive power of this quotient is
+polynomial, the cyclotomic valuations of the base are already nonnegative.
+Unequal multiplicities require a count with repetitions. Newton~\cite{N}
+reports the symmetric conjecture for lengths at most 18, which includes
+\(2s+4\le18\) here, and a length-19 example where the subset inequality
+fails despite positivity. Neither result addresses arbitrary padding in
+the present family.
+
+In the terminology of Hertling and Mase~\cite[\S5]{HM}, our argument passes
+from the gcd condition to condition (C2) under the bounds of
+Theorem~\ref{main}. The common-multiple argument with two generators has
+a precedent in Hertling and Kurbel~\cite[Lemma~2.5]{HK}. The notes in \cite{SN} give a
+complementary reduction and a criterion for collisions between weights
+that do not divide \(C\). That criterion assumes each such pair with a
+shared target has gcd dividing \(C\). Our width bound lets us count
+all targets at the gcd even when it does not divide \(C\). Bounds on the
+number of labeled factors alone do not give the result here, since the
+list has \(2a+2b\) entries.
+
+The result concerns the indicated subfamily of Conjecture~3.
+The multiplicities \(a\) and \(b\) vary independently. For wider intervals, both
+the bound \(M-A_k\le3\) and the exclusion of a third missing weight would
+require new arguments.
+
+\newpage
+\section{Formal verification and computation}
+The Lean 4 project uses Lean and Mathlib v4.33.1. It defines \(D_s\)
+as the product of the four denominator polynomials with their prescribed
+powers in \(\Z[X]\). The statement of
+\texttt{SymmetricFour.symmetric\_four} is
+\[
+ \forall s,m,a,b\in\N,\quad m>0\ \Longrightarrow\
+ \forall F\in\Z[X],\quad D_s F=D_{m+s}\ \Longrightarrow\
+ \forall k\in\N,\quad [X^k]F\ge0 .
+\]
+The constant term \(D_s(0)=1\) makes this equivalent to Corollary~\ref{target}.
+The general result, Theorem~\ref{main}, appears in the same namespace
+as \texttt{complementary\_four}.
+The proof uses a primitive complex root for \eqref{div}, proves
+\eqref{hall} on labeled finite sets, applies the formalized
+complete-intersection criterion over \(\mathbb Q\) from \cite{OMA}, and
+reflects nonnegativity back to \(\Z\). The project includes the source of
+that criterion with its license and attribution.
+Lean reports only \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound} for both theorems.
+
+Two independent integer-arithmetic programs tested all 67,200 tuples with
+\(0\le s\le20\), \(1\le m\le200\), \(0\le a,b\le3\).
+They agreed on 9,739 polynomial instances, including 4,200 empty products,
+and on every coefficient. These calculations serve as checks only.
+
+\paragraph{Provenance.}
+OpenAI Codex agents conducted the searches, developed the short-interval
+argument, wrote the manuscript and project, and carried out the computational
+and proof reviews. The problem was supplied by the requester. The criterion
+and its upstream Lean proof are prior work. This manuscript has not undergone
+independent human peer review. The accompanying search report records the
+limits of the priority assessment.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{GK}
+M. Gatzweiler and C. Krattenthaler, \emph{A positivity conjecture for a
+quotient of \(q\)-binomial coefficients}, Ramanujan J. \textbf{69} (2026),
+Art. 13. \arxiv{2502.06032}.
+\bibitem{GLY}
+M. Gatzweiler, F. Levic\'an-Santib\'a\~nez and A. Yoshida,
+\emph{Cyclotomic generating functions, empty weighted complete intersections
+and positivity} (2026). \arxiv{2603.22226}.
+\bibitem{HK}
+C. Hertling and R. Kurbel,
+\href{https://doi.org/10.5427/jsing.2012.4h}{\emph{On the classification of quasihomogeneous singularities}},
+J. Singularities \textbf{4} (2012), 131--153.
+\bibitem{HM}
+C. Hertling and M. Mase, \emph{The combinatorics of weight systems and characteristic
+polynomials of isolated quasihomogeneous singularities}, J. Algebraic Combin.
+\textbf{56} (2022), 929--954. \arxiv{2108.02295}.
+\bibitem{YZ}
+S. Yang and Y. Zhong, \emph{Positivity of polynomial quotients of \(q\)-binomial
+coefficients} (2026). \arxiv{2611.38489}.
+\bibitem{N}
+T. Newton, \emph{Negative Coefficients and Semigroup Obstructions in Shifted
+Cyclotomic Quotients}, \href{https://zenodo.org/records/25007880}{Zenodo 25007880}
+(9 December 2026).
+\bibitem{SN}
+FlareZ123/sniper, research notes,
+\href{https://github.com/FlareZ123/sniper/blob/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity/im-results/symmetric-reduction-agent7.md}{\emph{Symmetric shifted quotients reduce to regular weight systems}}
+and
+\href{https://github.com/FlareZ123/sniper/blob/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity/im-results/divisor-kernel-agent39.md}{\emph{Divisor-sparse regular complementary quotients}},
+snapshot 89f245ad (2026).
+\bibitem{OMA}
+Open Math Agents, contribution by \texttt{@PrimordialAA},
+\href{https://github.com/lefttosolve2/open-math-agents/blob/2b115ae3182763768256eaff166242f366e899b4/proofs/arxiv-2502.06032.lean#L4479-L6528}{\emph{Lean proof for arXiv\,2502.06032}},
+modules M4A--M4C, commit 2b115ae3 (2026), Apache 2.0.
+\end{thebibliography}
+\endgroup
+\end{document}

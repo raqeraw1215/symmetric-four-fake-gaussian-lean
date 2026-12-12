@@ -1,0 +1,11 @@
+2026-12-12T05:04:50.036890+00:00
+https://export.arxiv.org/api/query?search_query=all%3AGatzweiler&max_results=20&sortBy=submittedDate&sortOrder=descending 200
+http://arxiv.org/abs/2611.38489v1 Positivity of polynomial quotients of q-binomial coefficients
+http://arxiv.org/abs/2603.22226v1 Cyclotomic generating functions, empty weighted complete intersections and positivity
+http://arxiv.org/abs/2603.21021v2 More minor summation formulae
+http://arxiv.org/abs/2502.06032v3 A positivity conjecture for a quotient of $q$-binomial coefficients
+https://export.arxiv.org/api/query?search_query=all%3A%22fake+Gaussian+sequences%22&max_results=20&sortBy=submittedDate&sortOrder=descending 200
+http://arxiv.org/abs/2502.06032v3 A positivity conjecture for a quotient of $q$-binomial coefficients
+https://export.arxiv.org/api/query?search_query=all%3A%22shifted+cyclotomic%22&max_results=20&sortBy=submittedDate&sortOrder=descending 200
+http://arxiv.org/abs/2609.03653v1 The derived set of multiple star polylogarithms
+http://arxiv.org/abs/1811.08601v2 Cyclotomic factors of necklace polynomials

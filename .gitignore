@@ -1,0 +1,12 @@
+.lake/
+.tools/
+tmp/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.aux
+*.out
+*.synctex.gz
+*.zip
+

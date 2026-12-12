@@ -1,0 +1,22 @@
+2026-12-12T05:05:07.870439+00:00
+LEAN_NUM_THREADS=2
+$ lake env lean Audit.lean
+def SymmetricFour.product4 : ℕ → ℕ → ℕ → ℤ[X] :=
+fun s a b => (1 - X ^ (s + 1)) ^ a * (1 - X ^ (s + 2)) ^ b * (1 - X ^ (s + 3)) ^ b * (1 - X ^ (s + 4)) ^ a
+SymmetricFour.symmetric_four (s m a b : ℕ) (hm : 0 < m) (F : ℤ[X])
+  (hF : SymmetricFour.product4 s a b * F = SymmetricFour.product4 (m + s) a b) (k : ℕ) : 0 ≤ F.coeff k
+SymmetricFour.complementary_four {r s C : ℕ} (A B : Fin r → ℕ) (bounds : ∀ (i : Fin r), s + 1 ≤ B i ∧ B i ≤ s + 4)
+  (comp : ∀ (i : Fin r), A i + B i = C) (large : 2 * s + 6 ≤ C) (F : ℤ[X])
+  (hF : (∏ i, (1 - X ^ B i)) * F = ∏ i, (1 - X ^ A i)) (k : ℕ) : 0 ≤ F.coeff k
+'SymmetricFour.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.counts_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.coins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.Window.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.Window.only_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.Window.hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M4C.gly_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.complementary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricFour.symmetric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'expanded_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+All 10 reported dependency lists passed.

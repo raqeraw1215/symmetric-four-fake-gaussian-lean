@@ -1,0 +1,39 @@
+# Prior art and scope of the result
+
+**Review date** — 11 December 2026 in Los Angeles. Some records and command logs use 12 December UTC. The initial search preceded the proposed proof. The later checks used the more general complementary-weight formulation and the actual argument.
+
+## Assessment
+
+I found no public proof or counterexample covering every \(s,m,a,b\) in the question, and no earlier result whose stated hypotheses are automatically met for every instance. This is a **candidate for original research**. Priority is uncertain. The searches do not rule out an unindexed result, a different terminology, a private proof or a further deduction from earlier work. The mathematical statement, the Lean verification and the priority question have different kinds of evidence.
+
+The contribution proposed here is the implication from divisibility counts to all the subset-semigroup inequalities for any list of weights in \([s+1,s+4]\) paired with degrees \(C-B_i\), when \(C\ge2s+6\). The unrestricted symmetric conjecture remains outside the result. The four-position shifted family follows with \(C=m+2s+5\).
+
+## What was already known
+
+| Result checked | Relation to this work |
+|---|---|
+| [Gatzweiler–Krattenthaler, Conjecture 3, footnote 2 and Remark 7(2)](https://arxiv.org/pdf/2502.06032v3) | The original statement requires polynomiality at a given shift. The footnote describes tests on the requested family, and the remark treats one to three central entries. |
+| [Gatzweiler–Levicán-Santibáñez–Yoshida](https://arxiv.org/pdf/2603.22226) | Propositions 3.3 and 3.6 supply the general implication from the subset counts to positivity. Their Theorem 3.9 imposes a separation bound. At \((8,99,1,2)\) the required strict inequality would be \(111<108\). |
+| [Hertling–Kurbel](https://www.journalofsing.org/volume4/hertling-kurbel.pdf) and [Hertling–Mase](https://arxiv.org/pdf/2108.02295) | Earlier work on weight systems contains the gcd test, the condition (C2) and the two-generator argument for a common target. Three variables means three occurrences. |
+| [Yang–Zhong](https://arxiv.org/pdf/2611.38489), [Du](https://zdoorr.github.io/papers/gatzweiler-krattenthaler/) and [Peng](https://zenodo.org/records/24362745) | Results on Gaussian binomial quotients use intervals with each entry once. This treats \(a=b\) by taking a power after checking the base via cyclotomic valuations. The parameters \(a,b\) in this project vary independently. |
+| [Newton](https://zenodo.org/records/25007880) | The reported unrestricted-multiplicity symmetric theorem has total length at most 18. The prescribed vector has length \(2s+4\), so it applies here for \(s\le7\). The example at length 19 violates a sufficient criterion and has nonnegative coefficients. |
+| [FlareZ123/sniper, pinned problem directory](https://github.com/FlareZ123/sniper/tree/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity) | The complementary reduction, four- and five-label arguments, unrestricted three-support result, and dimension-independent sufficient tests were reviewed. The full set of notes and links checked is in the [GitHub report](research/github.md). |
+| [Open Math Agents, lines 4479–6528](https://github.com/lefttosolve2/open-math-agents/blob/2b115ae3182763768256eaff166242f366e899b4/proofs/arxiv-2502.06032.lean#L4479-L6528) | An upstream Lean proof of the general regular-sequence criterion is included and recompiled. Its hypotheses include the subset counts. The elementary proof of those counts in this project is separate. See [credit, license and provenance](third_party/open-math-agents/README.md). |
+| [CoPEER](https://github.com/qqliu/CoPEER/blob/105523fdaf018b62eaf2883347724dfe79935611/mathematics/discoveries/entries/number-theory/fake-gaussian-positivity-counterexample.md) and [Evidence Press](https://www.evidencepress.org/releases/shifted-cyclotomic-quotient-counterexamples/) | The negative examples have asymmetric exponent sequences. [Another issue on the same topic](https://github.com/1337isnot1337/solved-conjectures/issues/78) explicitly separates its Conjecture 4 disproof from unsuccessful searches on Conjecture 3. |
+| [Aurantium, eleven entries](https://github.com/Aurantium-47/stanton-eleven-entry-w-positivity) | The \(W\)-positivity claim assumes polynomiality for every shift and fixes the length at eleven. |
+
+## The closest overlap in the proof
+
+The [symmetric reduction](https://github.com/FlareZ123/sniper/blob/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity/im-results/symmetric-reduction-agent7.md) explains why complements are natural. The [four-label proof](https://github.com/FlareZ123/sniper/blob/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity/im-results/four-weights-positivity-agent12.md) and the [collision criterion](https://github.com/FlareZ123/sniper/blob/89f245ad32aff40bda7372ad2ff6cb27f737f415/problems/shifted-cyclotomic-positivity/im-results/divisor-kernel-agent39.md#a-dimension-independent-collision-criterion) already exploit common divisible targets. The latter criterion uses the hypothesis that the gcd of exceptional weights sharing a target divides \(C\). It also uses disjointness for a minimal deficient set.
+
+Here the comparison is made directly for every subset. Given distinct missing values \(x<y\) sharing a target \(M\), write \(g=\gcd(x,y)\). The span bound implies \(M<A_k+y\) and \(A_k\ge x\). Applying the two-generator lemma at both \(A_k\) and \(A_k-x\) proves that **every** numerator multiple of \(g\) supplies an external represented label. A third distinct missing value would leave only one external weight value, forcing pairwise separation at least two among three values in a span of three. This is the step that permits unrestricted multiplicities, even when \(g\nmid C\). The tuple \((2,20,1,2)\) illustrates the latter possibility. This comparison gives a reason for treating the argument as a potential extension of prior work. It does not assert that no alternative proof can be assembled from existing theorems.
+
+## Search trail and limits
+
+* [Literature report](research/literature.md) records keywords, dated arXiv and OpenAlex citation searches, Zenodo queries, Google Scholar access attempts, the original paper, and a second search under the terminology of singularities and weight systems.
+* [GitHub report](research/github.md) records searches across repositories, code, issues, pull requests and commits, including recent history in the specified project.
+* [Forums and databases](research/forums.md) covers MathOverflow, Mathematics Stack Exchange, IsItSolved, Lean and formal-conjecture projects, Zenodo and other problem catalogs. [Query script](research/forum_search.py) and [captured results](research/forum_queries.txt) accompany it.
+* The final [arXiv API check](research/arxiv-recheck.txt) returned the original paper, the general criterion, the unweighted interval paper and unrelated records. The GitHub follow-up checked recent sniper commits through [d598ee80](https://github.com/FlareZ123/sniper/commit/d598ee803a8c48933bddabf3fefc6f9be5883c19), commits mentioning Gatzweiler, issues with “Gatzweiler” and “symmetric”, and activity matching “cyclotomic” within sniper. No direct resolution surfaced.
+* Google Scholar presented a verification challenge. Semantic Scholar throttled a request. GitHub search missed a known path, so the specified notes were also fetched directly. Bounded query lists and indexing delays limit negative conclusions. Preprint and repository claims are reported with their stated scope. We did not certify all external manuscripts or reproduce the omitted supplementary data of Newton's record.
+
+The [mathematical review](research/math-review.md) and [Lean source review](research/lean-review.md) are separate AI-assisted checks. No human peer review or external submission is claimed.
